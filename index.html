@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Uttkarsh Raj | Software Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursor-trail"></div>
+
+<canvas id="canvas-bg"></canvas>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">UR<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certs">Awards</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="status-badge">
+    <div class="status-dot"></div>
+    OPEN TO WORK
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="about">
+<div id="hero">
+  <div class="hero-left">
+    <div class="hero-tag">
+      <div class="hero-tag-line"></div>
+      Software Developer &amp; Full Stack Engineer
+    </div>
+    <div class="hero-name">
+      <span class="first">Uttkarsh</span>
+      <span class="last glitch" data-text="RAJ">RAJ</span>
+    </div>
+    <div class="hero-title">
+      <span id="typed-text"></span><span class="cursor-blink"></span>
+    </div>
+    <p class="hero-summary">
+      Passionate Software Developer with hands-on experience in full-stack web development, 
+      AI-integrated applications, and scalable software systems. Building the future with 
+      code, one commit at a time.
+    </p>
+    <div class="hero-cta">
+      <a href="mailto:uttkarshrajlalganj@gmail.com" class="btn-primary">⚡ Hire Me</a>
+      <a href="#projects" class="btn-secondary">◈ View Projects</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num" id="counter-projects">0</span>
+        <span class="stat-label">Projects</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" id="counter-skills">0</span>
+        <span class="stat-label">Technologies</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" id="counter-certs">0</span>
+        <span class="stat-label">Certificates</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="photo-frame">
+      <div class="photo-glow"></div>
+      <div class="photo-ring"></div>
+      <div class="photo-hexagon">
+        <img src="my-photo.jpeg" alt="Uttkarsh Raj"/>
+      </div>
+    </div>
+    <div class="orbit-badge orbit-badge-1">🎓 B.Tech CSE</div>
+    <div class="orbit-badge orbit-badge-2">⚡ MERN Stack</div>
+    <div class="orbit-badge orbit-badge-3">🤖 AI/ML</div>
+  </div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<div class="section-inner">
+  <div class="section-header reveal">
+    <span class="section-num">01.</span>
+    <h2 class="section-title">Skills &amp; Arsenal</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-card reveal">
+      <div class="skill-card-icon">⚙️</div>
+      <div class="skill-card-title">Languages</div>
+      <div class="skill-tags">
+        <span class="skill-tag">C++</span>
+        <span class="skill-tag">Java</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">SQL</span>
+      </div>
+      <div class="skill-bar-group">
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>C++ / Java</span><span>85%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>JavaScript</span><span>80%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="skill-card-icon">🖥️</div>
+      <div class="skill-card-title">Frontend</div>
+      <div class="skill-tags">
+        <span class="skill-tag">React.js</span>
+        <span class="skill-tag">HTML5</span>
+        <span class="skill-tag">CSS3</span>
+        <span class="skill-tag">Tailwind CSS</span>
+      </div>
+      <div class="skill-bar-group">
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>React.js</span><span>80%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>HTML/CSS</span><span>90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="skill-card-icon">🔧</div>
+      <div class="skill-card-title">Backend</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Node.js</span>
+        <span class="skill-tag">Express.js</span>
+        <span class="skill-tag">REST APIs</span>
+      </div>
+      <div class="skill-bar-group">
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Node / Express</span><span>75%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="skill-card-icon">🗄️</div>
+      <div class="skill-card-title">Database</div>
+      <div class="skill-tags">
+        <span class="skill-tag">MongoDB</span>
+        <span class="skill-tag">MySQL</span>
+      </div>
+      <div class="skill-bar-group">
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>MongoDB</span><span>78%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="78"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>MySQL</span><span>72%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="72"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="skill-card-icon">🛠️</div>
+      <div class="skill-card-title">Dev Tools</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Git</span>
+        <span class="skill-tag">GitHub</span>
+        <span class="skill-tag">VS Code</span>
+        <span class="skill-tag">Google Colab</span>
+      </div>
+    </div>
+
+    <div class="skill-card reveal">
+      <div class="skill-card-icon">🧠</div>
+      <div class="skill-card-title">Core CS</div>
+      <div class="skill-tags">
+        <span class="skill-tag">DSA</span>
+        <span class="skill-tag">OOP</span>
+        <span class="skill-tag">OS</span>
+        <span class="skill-tag">Networks</span>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+<div class="section-inner">
+  <div class="section-header reveal">
+    <span class="section-num">02.</span>
+    <h2 class="section-title">Experience</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <div class="timeline-meta">
+          <div class="timeline-role">Full Stack Developer — Summer Intern</div>
+          <div class="timeline-period">JUN 2025</div>
+        </div>
+        <div class="timeline-company">📍 Chandigarh University, Punjab, India</div>
+        <ul class="timeline-points">
+          <li>Worked on full-stack web development projects using modern frontend and backend technologies.</li>
+          <li>Built responsive user interfaces and integrated backend APIs for dynamic web applications.</li>
+          <li>Collaborated with mentors and peers in designing scalable and efficient software solutions.</li>
+          <li>Gained practical experience in project development lifecycle, debugging, and deployment concepts.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <div class="timeline-meta">
+          <div class="timeline-role">B.Tech Computer Science Engineering</div>
+          <div class="timeline-period">2023 – 2027</div>
+        </div>
+        <div class="timeline-company">📍 Chandigarh University, Punjab, India</div>
+        <ul class="timeline-points">
+          <li>Pursuing Bachelor of Technology in Computer Science Engineering.</li>
+          <li>Active in competitive programming and software development projects.</li>
+          <li>Focus areas: Full-Stack Development, AI Integration, System Design.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<div class="section-inner">
+  <div class="section-header reveal">
+    <span class="section-num">03.</span>
+    <h2 class="section-title">Projects</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-num">PROJECT // 001</div>
+      <div class="project-name">FlowTask</div>
+      <div class="project-subtitle">MERN Task Management Platform</div>
+      <p class="project-desc">A full-stack task management platform to help users organize, track, and manage daily workflows efficiently with secure authentication and deadline tracking.</p>
+      <div class="project-tech">
+        <span class="tech-badge">MongoDB</span>
+        <span class="tech-badge">Express.js</span>
+        <span class="tech-badge">React.js</span>
+        <span class="tech-badge">Node.js</span>
+      </div>
+      <ul class="project-features">
+        <li>Secure user authentication system</li>
+        <li>Task creation &amp; status tracking</li>
+        <li>Deadline &amp; workflow management</li>
+        <li>REST API integration</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <div class="project-num">PROJECT // 002</div>
+      <div class="project-name">Mini Google</div>
+      <div class="project-subtitle">AI Search Chatbot</div>
+      <p class="project-desc">An intelligent AI-powered chatbot with a Google-inspired interface capable of generating dynamic, conversational responses using Gemini API.</p>
+      <div class="project-tech">
+        <span class="tech-badge">HTML/CSS</span>
+        <span class="tech-badge">JavaScript</span>
+        <span class="tech-badge">Python</span>
+        <span class="tech-badge">Gemini API</span>
+      </div>
+      <ul class="project-features">
+        <li>Google-inspired responsive UI</li>
+        <li>Gemini AI query handling</li>
+        <li>Python backend integration</li>
+        <li>Dynamic conversation flow</li>
+      </ul>
+    </div>
+
+    <div class="project-card">
+      <div class="project-num">PROJECT // 003</div>
+      <div class="project-name">SkillBridge</div>
+      <div class="project-subtitle">Global Student & Developer Collaboration</div>
+      <p class="project-desc">A collaborative platform where students, developers, and learners connect globally for project collaboration, mentorship, and skill development.</p>
+      <div class="project-tech">
+        <span class="tech-badge">MERN Stack</span>
+        <span class="tech-badge">Socket.IO</span>
+        <span class="tech-badge">Firebase</span>
+        <span class="tech-badge">AI Recommendation</span>
+      </div>
+      <ul class="project-features">
+        <li>AI-powered skill matching</li>
+        <li>Real-time communication</li>
+        <li>Team formation system</li>
+        <li>Mentorship platform</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CERTIFICATES & ACHIEVEMENTS -->
+<section id="certs">
+<div class="section-inner">
+  <div class="section-header reveal">
+    <span class="section-num">04.</span>
+    <h2 class="section-title">Achievements</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="achievement-banner reveal">
+    <div class="achievement-trophy">🏆</div>
+    <div class="achievement-text">
+      <div class="achievement-title">2nd Place — Java Quiz Competition</div>
+      <div class="achievement-sub">Chandigarh University · Competitive Programming Achievement</div>
+    </div>
+  </div>
+
+  <div class="certs-grid">
+    <div class="cert-card reveal">
+      <div class="cert-icon">📊</div>
+      <div class="cert-body">
+        <div class="cert-title">What is Data Science?</div>
+        <div class="cert-source">COURSERA</div>
+        <div class="cert-date">Jun 2025</div>
+      </div>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-icon">🗄️</div>
+      <div class="cert-body">
+        <div class="cert-title">SQL: A Practical Introduction for Querying Databases</div>
+        <div class="cert-source">COURSERA</div>
+        <div class="cert-date">Mar 2025</div>
+      </div>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-icon">💾</div>
+      <div class="cert-body">
+        <div class="cert-title">Introduction to Databases</div>
+        <div class="cert-source">COURSERA</div>
+        <div class="cert-date">Mar 2025</div>
+      </div>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-icon">🤖</div>
+      <div class="cert-body">
+        <div class="cert-title">The Arduino Platform and C Programming</div>
+        <div class="cert-source">COURSERA</div>
+        <div class="cert-date">Oct 2024</div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="section-inner">
+  <div class="section-header reveal">
+    <span class="section-num">05.</span>
+    <h2 class="section-title">Contact</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="contact-grid">
+    <div class="reveal">
+      <p class="contact-intro">
+        Have a project in mind or want to collaborate? I'm currently open to new opportunities — 
+        from full-stack development to AI-integrated applications.
+        Let's build something extraordinary together.
+      </p>
+      <div class="contact-items">
+        <a href="mailto:uttkarshrajlalganj@gmail.com" class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div class="contact-detail">
+            <div class="contact-label">Email</div>
+            <div class="contact-value">uttkarshrajlalganj@gmail.com</div>
+          </div>
+        </a>
+        <a href="tel:+919523805604" class="contact-item">
+          <div class="contact-icon">📱</div>
+          <div class="contact-detail">
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">+91 9523805604</div>
+          </div>
+        </a>
+        <a href="https://github.com/uttkarsh2709-code" target="_blank" class="contact-item">
+          <div class="contact-icon">🐙</div>
+          <div class="contact-detail">
+            <div class="contact-label">GitHub</div>
+            <div class="contact-value">github.com/uttkarsh2709-code</div>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/uttkarsh-raj-30a71b289/" target="_blank" class="contact-item">
+          <div class="contact-icon">💼</div>
+          <div class="contact-detail">
+            <div class="contact-label">LinkedIn</div>
+            <div class="contact-value">linkedin.com/in/uttkarsh-raj-30a71b289/</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="terminal">
+        <div class="terminal-header">
+          <div class="terminal-dot td-red"></div>
+          <div class="terminal-dot td-yellow"></div>
+          <div class="terminal-dot td-green"></div>
+          <div class="terminal-title">uttkarsh@portfolio:~</div>
+        </div>
+        <div class="terminal-body">
+          <div><span class="t-cmd">$ </span><span class="t-arg">whoami</span></div>
+          <div class="t-out">Uttkarsh Raj — Software Developer</div>
+          <div><span class="t-cmd">$ </span><span class="t-arg">cat skills.txt</span></div>
+          <div class="t-out">MERN · Java · C++ · AI/ML · DSA</div>
+          <div><span class="t-cmd">$ </span><span class="t-arg">cat status.txt</span></div>
+          <div class="t-out" style="color:var(--neon-green);">✓ Open to opportunities</div>
+          <div><span class="t-cmd">$ </span><span class="t-arg">echo $UNIVERSITY</span></div>
+          <div class="t-out">Chandigarh University (2023–2027)</div>
+          <div><span class="t-cmd">$ </span><span class="t-arg">git log --oneline</span></div>
+          <div class="t-out">FlowTask, MiniGoogle, SkillBridge...</div>
+          <div><span class="t-cmd">$ </span><span class="t-arg">hire uttkarsh --asap</span></div>
+          <div class="t-out" style="color:var(--neon-cyan);">Initializing contact... <span class="t-cursor"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<footer>
+  <div class="footer-copy">© 2025 UTTKARSH RAJ — DESIGNED &amp; BUILT WITH ⚡</div>
+  <div class="footer-built">
+    <span style="color:var(--neon-cyan);">B.Tech CSE</span>
+    &nbsp;·&nbsp;
+    <span>CHANDIGARH UNIVERSITY</span>
+    &nbsp;·&nbsp;
+    <span style="color:var(--neon-green);">INDIA</span>
+  </div>
+</footer>
+
+<script>
+// ── CURSOR ──
+const cursor = document.getElementById('cursor');
+const trail = document.getElementById('cursor-trail');
+let mx = 0, my = 0, tx = 0, ty = 0;
+
+document.addEventListener('mousemove', e => {
+  mx = e.clientX; my = e.clientY;
+  cursor.style.left = mx + 'px';
+  cursor.style.top = my + 'px';
+});
+
+function updateTrail() {
+  tx += (mx - tx) * 0.12;
+  ty += (my - ty) * 0.12;
+  trail.style.left = tx + 'px';
+  trail.style.top = ty + 'px';
+  requestAnimationFrame(updateTrail);
+}
+updateTrail();
+
+document.querySelectorAll('a, button').forEach(el => {
+  el.addEventListener('mouseenter', () => {
+    cursor.style.transform = 'translate(-50%,-50%) scale(2)';
+    cursor.style.borderColor = '#ff00aa';
+  });
+  el.addEventListener('mouseleave', () => {
+    cursor.style.transform = 'translate(-50%,-50%) scale(1)';
+    cursor.style.borderColor = 'var(--neon-cyan)';
+  });
+});
+
+// ── CANVAS CIRCUIT BACKGROUND ──
+const canvas = document.getElementById('canvas-bg');
+const ctx = canvas.getContext('2d');
+
+function resize() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+resize();
+window.addEventListener('resize', resize);
+
+// Nodes
+const nodes = [];
+const N = 60;
+
+for (let i = 0; i < N; i++) {
+  nodes.push({
+    x: Math.random() * canvas.width,
+    y: Math.random() * canvas.height,
+    vx: (Math.random() - 0.5) * 0.4,
+    vy: (Math.random() - 0.5) * 0.4,
+    r: Math.random() * 2 + 1,
+    pulse: Math.random() * Math.PI * 2
+  });
+}
+
+// Robot arm segments (decorative)
+const arms = [];
+for (let i = 0; i < 3; i++) {
+  arms.push({
+    x: Math.random() * canvas.width,
+    y: Math.random() * canvas.height,
+    segments: [
+      { len: 60, angle: Math.random() * Math.PI * 2, speed: (Math.random() - 0.5) * 0.005 },
+      { len: 40, angle: Math.random() * Math.PI * 2, speed: (Math.random() - 0.5) * 0.008 },
+      { len: 25, angle: Math.random() * Math.PI * 2, speed: (Math.random() - 0.5) * 0.012 }
+    ]
+  });
+}
+
+function drawArm(arm) {
+  let x = arm.x, y = arm.y;
+  ctx.lineWidth = 1;
+  arm.segments.forEach((seg, i) => {
+    seg.angle += seg.speed;
+    const nx = x + Math.cos(seg.angle) * seg.len;
+    const ny = y + Math.sin(seg.angle) * seg.len;
+    const alpha = 0.15 - i * 0.04;
+    ctx.strokeStyle = `rgba(0,245,255,${alpha})`;
+    ctx.beginPath();
+    ctx.moveTo(x, y);
+    ctx.lineTo(nx, ny);
+    ctx.stroke();
+    // Joint circle
+    ctx.beginPath();
+    ctx.arc(x, y, 3, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(0,245,255,${alpha + 0.05})`;
+    ctx.fill();
+    x = nx; y = ny;
+  });
+  // End effector
+  ctx.beginPath();
+  ctx.arc(x, y, 2, 0, Math.PI * 2);
+  ctx.fillStyle = 'rgba(0,255,136,0.2)';
+  ctx.fill();
+}
+
+// Data packets moving along edges
+const packets = [];
+for (let i = 0; i < 8; i++) {
+  packets.push({ progress: Math.random(), fromIdx: Math.floor(Math.random() * N), speed: 0.002 + Math.random() * 0.003 });
+}
+
+function animate() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Update nodes
+  nodes.forEach(n => {
+    n.x += n.vx; n.y += n.vy;
+    n.pulse += 0.02;
+    if (n.x < 0 || n.x > canvas.width) n.vx *= -1;
+    if (n.y < 0 || n.y > canvas.height) n.vy *= -1;
+  });
+
+  // Draw edges
+  for (let i = 0; i < N; i++) {
+    for (let j = i + 1; j < N; j++) {
+      const dx = nodes[i].x - nodes[j].x;
+      const dy = nodes[i].y - nodes[j].y;
+      const dist = Math.sqrt(dx*dx + dy*dy);
+      if (dist < 140) {
+        const alpha = (1 - dist/140) * 0.18;
+        ctx.strokeStyle = `rgba(0,128,255,${alpha})`;
+        ctx.lineWidth = 0.5;
+        ctx.beginPath();
+        ctx.moveTo(nodes[i].x, nodes[i].y);
+        ctx.lineTo(nodes[j].x, nodes[j].y);
+        ctx.stroke();
+      }
+    }
+  }
+
+  // Draw nodes
+  nodes.forEach(n => {
+    const glow = 0.4 + 0.3 * Math.sin(n.pulse);
+    ctx.beginPath();
+    ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(0,245,255,${glow * 0.5})`;
+    ctx.fill();
+    // Cross mark
+    ctx.strokeStyle = `rgba(0,245,255,${glow * 0.3})`;
+    ctx.lineWidth = 0.5;
+    ctx.beginPath();
+    ctx.moveTo(n.x - 4, n.y); ctx.lineTo(n.x + 4, n.y);
+    ctx.moveTo(n.x, n.y - 4); ctx.lineTo(n.x, n.y + 4);
+    ctx.stroke();
+  });
+
+  // Draw packets
+  packets.forEach(p => {
+    p.progress += p.speed;
+    if (p.progress >= 1) {
+      p.progress = 0;
+      p.fromIdx = Math.floor(Math.random() * N);
+    }
+    const toIdx = (p.fromIdx + 1) % N;
+    const from = nodes[p.fromIdx], to = nodes[toIdx];
+    const dist = Math.sqrt((from.x-to.x)**2 + (from.y-to.y)**2);
+    if (dist < 140) {
+      const px = from.x + (to.x - from.x) * p.progress;
+      const py = from.y + (to.y - from.y) * p.progress;
+      ctx.beginPath();
+      ctx.arc(px, py, 2, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(0,255,136,0.6)';
+      ctx.fill();
+    }
+  });
+
+  // Draw robot arms
+  arms.forEach(drawArm);
+
+  requestAnimationFrame(animate);
+}
+animate();
+
+// ── TYPED TEXT ──
+const roles = ['Full Stack Developer', 'MERN Stack Engineer', 'AI App Builder', 'Problem Solver', 'Java Developer'];
+let roleIdx = 0, charIdx = 0, deleting = false;
+const typedEl = document.getElementById('typed-text');
+
+function typeEffect() {
+  const current = roles[roleIdx];
+  if (!deleting) {
+    typedEl.textContent = current.slice(0, ++charIdx);
+    if (charIdx === current.length) { deleting = true; setTimeout(typeEffect, 2000); return; }
+  } else {
+    typedEl.textContent = current.slice(0, --charIdx);
+    if (charIdx === 0) { deleting = false; roleIdx = (roleIdx + 1) % roles.length; }
+  }
+  setTimeout(typeEffect, deleting ? 50 : 90);
+}
+typeEffect();
+
+// ── COUNTERS ──
+function animateCounter(el, target) {
+  let count = 0;
+  const step = target / 40;
+  const timer = setInterval(() => {
+    count = Math.min(count + step, target);
+    el.textContent = Math.round(count) + (target === 15 ? '+' : '+');
+    if (count >= target) clearInterval(timer);
+  }, 40);
+}
+
+setTimeout(() => {
+  animateCounter(document.getElementById('counter-projects'), 3);
+  animateCounter(document.getElementById('counter-skills'), 15);
+  animateCounter(document.getElementById('counter-certs'), 4);
+}, 1400);
+
+// ── SCROLL REVEAL ──
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      // Animate skill bars
+      entry.target.querySelectorAll('.skill-bar-fill').forEach(bar => {
+        bar.style.width = bar.dataset.width + '%';
+      });
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.reveal, .timeline-item, .project-card').forEach(el => observer.observe(el));
+
+// Also observe skill bars globally
+document.querySelectorAll('.skill-bar-fill').forEach(bar => {
+  const mo = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) {
+      bar.style.width = bar.dataset.width + '%';
+      mo.disconnect();
+    }
+  }, { threshold: 0.3 });
+  mo.observe(bar);
+});
+
+// ── NAV active state ──
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(sec => {
+    if (window.scrollY >= sec.offsetTop - 200) current = sec.id;
+  });
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.style.color = a.getAttribute('href') === '#' + current ? 'var(--neon-cyan)' : '';
+  });
+});
+</script>
+  <script src="script.js"></script>
+</body>
+</html>
